@@ -1,0 +1,40 @@
+#1 Navigation links not working.
+problem the navigation links at the top of the webpage were displayed as plain text and could not be clicked
+the cause was the link were created using text elements instead of HTML anchor (<a>) tags.
+before
+1 Home
+2 About
+3 Contact
+After
+index.htmlHome</a>
+about.htmlAbout</a>
+contact.htmlContact</a>
+#2 Page styling Looked incorrect
+Problem before head was the webpage content appeared crowded with no spacing between sections.
+Cause:
+The Css did not contain margin or padding rules the page elemnts
+Fix attempt
+I added spacing to the page using CSS.
+Before
+ body {
+     font-family: Arial;
+ }
+ After
+  body {
+      front=family: Arial;
+      margin: 20px;
+  }
+
+  section {
+    padding: 10px;
+  }
+#3 Button click did not work
+Problem the button was displayed on the page but clicking it did not perform any action.
+
+Cause: There was no JavaScript event attached to the button.
+
+before <button id="mybutton">Click Me</button>
+ After
+ document.getElementById("myButton").addEventListener("click", function() {
+    alert("Button clicked!");
+});
